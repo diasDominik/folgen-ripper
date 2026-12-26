@@ -81,7 +81,7 @@ class RipperFlowTest {
     private fun assertEpisodeOrder(sizes: List<Long>) =
         assertTrue(
             sizes.size == 4 &&
-                sizes.zip(expectedSizes).all { (actual, expected) ->
+                sizes.zip(expectedSizes).all { [actual, expected] ->
                     abs(actual - expected) < 1000
                 },
             "$sizes instead of $expectedSizes",
@@ -142,7 +142,7 @@ class RipperFlowTest {
             assertEquals(false, state.orderSecured)
             assertEquals(0, state.pendingCount)
             vm.onSeriesChange("X")
-            val (first, second) = state.episodes.map { it.key }
+            val [first, second] = state.episodes.map { it.key }
             vm.onToggle(second)
             vm.onToggle(first)
             vm.onMove(second, -1)

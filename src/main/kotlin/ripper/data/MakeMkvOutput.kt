@@ -32,7 +32,7 @@ internal object MakeMkvOutput {
             .filter { it.startsWith("TINFO:") }
             .map(::fields)
             .groupBy({ it[0].toInt() }, { it[1].toInt() to it[3] })
-            .map { (id, attributes) ->
+            .map { [id, attributes] ->
                 val values = attributes.toMap()
                 DiscTitle(
                     id = id,
@@ -55,7 +55,7 @@ internal object MakeMkvOutput {
     /** Overall progress 0..1 from `PRGV:current,total,maximum`. */
     fun progress(line: String): Float? {
         if (!line.startsWith("PRGV:")) return null
-        val (_, total, max) = fields(line).mapNotNull(String::toFloatOrNull).takeIf { it.size == 3 } ?: return null
+        val [_, total, max] = fields(line).mapNotNull(String::toFloatOrNull).takeIf { it.size == 3 } ?: return null
         return if (max > 0) total / max else 0f
     }
 

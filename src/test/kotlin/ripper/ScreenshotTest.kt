@@ -147,8 +147,8 @@ class ScreenshotTest {
             }
         for (language in Language.entries) {
             for (appearance in listOf(Appearance.LIGHT, Appearance.DARK)) {
-                for ((name, state) in states) {
-                    val (width, height) = if (name == "unsecured") 1104 to 660 else 1264 to 780 // minimum and default window size
+                for ([name, state] in states) {
+                    val [width, height] = if (name == "unsecured") 1104 to 660 else 1264 to 780 // minimum and default window size
                     val image =
                         ImageComposeScene(width, height, Density(1f)) {
                             RipperTheme(appearance) {

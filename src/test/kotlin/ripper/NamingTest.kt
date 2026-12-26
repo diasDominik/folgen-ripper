@@ -46,7 +46,7 @@ class NamingTest {
             "Dragon Ball 1-1" to SeriesGuess("Dragon Ball", 1),
             "ROSEANNE_1_2" to SeriesGuess("ROSEANNE", 1),
             "" to SeriesGuess("", null),
-        ).forEach { (disc, expected) -> assertEquals(expected, guessSeries(disc), disc) }
+        ).forEach { [disc, expected] -> assertEquals(expected, guessSeries(disc), disc) }
     }
 
     @Test fun `existing episodes are recognised`() {

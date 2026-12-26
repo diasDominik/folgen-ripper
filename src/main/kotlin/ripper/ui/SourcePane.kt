@@ -75,7 +75,7 @@ private fun ModeSwitch(
             .background(palette.well)
             .padding(4.dp),
     ) {
-        listOf(Mode.RIP_DISC to Res.string.mode_rip, Mode.RENAME_FILES to Res.string.mode_rename).forEach { (item, label) ->
+        listOf(Mode.RIP_DISC to Res.string.mode_rip, Mode.RENAME_FILES to Res.string.mode_rename).forEach { [item, label] ->
             val selected = item == mode
             Box(
                 Modifier

@@ -6,7 +6,7 @@ lifecycle = "2.11.0"
 coroutines = "1.11.0"
 filekit = "0.17.1"
 jna = "5.19.1"
-ktlint-cli = "1.8.0"
+ktlint-cli = "2.0.0"
 ktlint-gradle = "15.0.1"
 
 [libraries]

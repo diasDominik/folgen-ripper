@@ -28,6 +28,8 @@ Alle Versionen stehen in `gradle/libs.versions.toml`.
 
 ## Codestil
 
+Zerlegt wird nach Position mit eckigen Klammern (Kotlin 2.5): `val [name, items] = …`
+
     ./gradlew ktlintFormat    # formatieren
     ./gradlew ktlintCheck     # prüfen, läuft auch bei ./gradlew check mit
 
