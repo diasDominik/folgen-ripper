@@ -1,0 +1,13 @@
+# Build
+.gradle/
+.kotlin/
+build/
+
+# IDE and local machine
+.idea/
+*.iml
+local.properties
+
+# Operating system
+.DS_Store
+Thumbs.db
